@@ -1,5 +1,3 @@
-mejora este código como si fueras un game de profesional, hazlo adictivo y perfecto: mejora este código comonsi fueras un gamedev senior.
-
 import streamlit as st
 import random
 import base64
